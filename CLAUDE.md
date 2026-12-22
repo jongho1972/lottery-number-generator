@@ -50,12 +50,6 @@ python collect_pension.py
 - **로또**: 전체 회차 번호별 출현 빈도로 확률 계산 → `확률 × random()`으로 고빈도 추천, `(1/확률) × random()`으로 저빈도 추천
 - **연금복권**: 자리(0~5)별로 독립적으로 빈도 계산 → 동일한 두 전략을 각 자리에 적용해 고빈도/저빈도 6자리 각각 생성
 
-### API 응답 구조
-
-- **`/api/lotto`**: `high_freq`, `low_freq`, `total_rounds`, `round_range`, `top5`, `bottom5`, `cache_updated`
-- **`/api/pension`**: `high_freq`, `low_freq`, `total_rounds`, `round_range`, `cache_updated`, `position_stats[]`
-  - `position_stats` 각 항목: `pos`, `top_digit`, `top_count`, `bottom_digit`, `bottom_count`
-
 ### GitHub 푸시 전 체크리스트
 
 GitHub Actions가 두 종목 모두 자동 갱신·배포하므로 일반적으론 별도 작업 불필요.
